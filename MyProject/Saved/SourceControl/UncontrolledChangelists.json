@@ -5,6 +5,9 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/Student/Downloads/Graphics-project-main/Graphics-project-main/MyProject/Content/FirstPerson/Maps/lvl_graphics.umap",
+				"C:/Users/Student/Downloads/Graphics-project-main/Graphics-project-main/MyProject/Content/Materials/weegee.uasset",
+				"C:/Users/Student/Downloads/Graphics-project-main/Graphics-project-main/MyProject/Content/Materials/sddefault.uasset",
 				"C:/Users/Harry/Documents/Unreal Projects/MyProject/Content/StarterContent/Architecture/Floor_400x400.uasset",
 				"C:/Users/Harry/Documents/Unreal Projects/MyProject/Content/_bps/actors/BP_LightSystem.uasset",
 				"C:/Users/Harry/Documents/Unreal Projects/MyProject/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/0/WB/V4ALNTJYOVWM8BU452CKV5.uasset",
